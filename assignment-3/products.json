@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Hair Formula Rx",
+    "price": 29.95,
+    "description": "Stimulate hair growth with a prescription-powered formula.",
+    "image": "https://images.unsplash.com/photo-1729703551598-1940f8e4f43c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 2,
+    "name": "DayPrime Rx",
+    "price": 24.00,
+    "description": "Acne Treatment + Blurring Primer.",
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 3,
+    "name": "HydroTret Rx",
+    "price": 35.00,
+    "description": "Target texture and hydrate for smoother skin.",
+    "image": "https://images.unsplash.com/photo-1556228841-fb0779df1db1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 4,
+    "name": "Body Cleanse Rx",
+    "price": 22.00,
+    "description": "Cleanse and help treat body acne with prescription care.",
+    "image": "https://plus.unsplash.com/premium_photo-1679511319147-4bae076070ad?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 5,
+    "name": "Gentle Cleanser",
+    "price": 18.00,
+    "description": "Cleanses skin without stripping natural moisture.",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Everyday Sunscreen",
+    "price": 20.00,
+    "description": "SPF 30 lightweight invisible broad-spectrum finish.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 7,
+    "name": "Dark Spot Formula",
+    "price": 28.00,
+    "description": "Brightens post-acne marks and evens skin tone.",
+    "image": "https://images.unsplash.com/photo-1654154165206-66a9dd81bf71?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 8,
+    "name": "Rich Moisturizer",
+    "price": 25.00,
+    "description": "Deep hydration for dry and sensitive skin types.",
+    "image": "https://images.unsplash.com/photo-1556228720-210aabb357b7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  }
+]
