@@ -1,0 +1,42 @@
+<%- include('../partials/header') %>
+
+  <main class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-7">
+        <h2 class="fw-bold mb-4 text-dark fs-3"><%= title %></h2>
+
+        <% errors.forEach(error => { %>
+          <div class="alert alert-danger"><%= error %></div>
+        <% }) %>
+
+        <form action="<%= action %>" method="POST">
+          <label class="form-label fw-bold text-dark">Name</label>
+          <input type="text" name="name" value="<%= values.name %>" class="form-control mb-3">
+
+          <label class="form-label fw-bold text-dark">Price</label>
+          <input type="text" name="price" value="<%= values.price %>" class="form-control mb-3">
+
+          <label class="form-label fw-bold text-dark">Category</label>
+          <select name="category" class="form-select mb-3">
+            <option value="">Select a category</option>
+            <% categories.forEach(c => { %>
+            <option value="<%= c %>" <%= c === values.category ? 'selected' : '' %>><%= c %></option>
+            <% }) %>
+          </select>
+
+          <label class="form-label fw-bold text-dark">Image URL</label>
+          <input type="text" name="image" value="<%= values.image %>" class="form-control mb-3">
+
+          <label class="form-label fw-bold text-dark">Description</label>
+          <textarea name="description" class="form-control mb-3" rows="3"><%= values.description %></textarea>
+
+          <label class="form-label fw-bold text-dark">Stock</label>
+          <input type="text" name="stock" value="<%= values.stock %>" class="form-control mb-3">
+
+          <button type="submit" class="btn btn-dark w-100 rounded-pill">Save</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+<%- include('../partials/footer') %>

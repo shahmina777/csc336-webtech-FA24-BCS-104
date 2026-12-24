@@ -1,0 +1,51 @@
+
+.announcement-bar {
+  background-color: #7b51e3;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+.btn-purple, .bg-purple {
+  background-color: #7b51e3 !important;
+  border-color: #7b51e3 !important;
+}
+
+.btn-purple:hover {
+  background-color: #6439ca !important;
+}
+
+.text-purple {
+  color: #7b51e3 !important;
+}
+
+
+.hero-section {
+  background-color: #f7f5fa;
+}
+
+
+.product-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-detail-img {
+  max-height: 400px;
+  object-fit: contain;
+}
+
+
+h1, h2, h3, .card-title {
+  font-weight: 800 !important;
+  letter-spacing: -0.5px;     
+}

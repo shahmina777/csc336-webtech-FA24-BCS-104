@@ -1,0 +1,44 @@
+<%- include('../partials/header') %>
+
+  <main class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold text-dark fs-3 m-0">Admin Products</h2>
+      <a href="/admin/products/new" class="btn btn-purple rounded-pill px-4 text-white">Add New Product</a>
+    </div>
+
+    <% success.forEach(message => { %>
+      <div class="alert alert-success"><%= message %></div>
+    <% }) %>
+
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% products.forEach(product => { %>
+          <tr>
+            <td><%= product.name %></td>
+            <td><%= product.category %></td>
+            <td>$<%= product.price.toFixed(2) %></td>
+            <td><%= product.stock %></td>
+            <td class="d-flex gap-2">
+              <a href="/admin/products/<%= product.id %>/edit" class="btn btn-dark btn-sm rounded-pill px-3">Edit</a>
+              <form action="/admin/products/<%= product.id %>/delete" method="POST" class="m-0">
+                <button type="submit" class="btn btn-outline-danger btn-sm rounded-pill px-3">Delete</button>
+              </form>
+            </td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+<%- include('../partials/footer') %>

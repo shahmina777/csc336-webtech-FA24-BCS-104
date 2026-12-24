@@ -1,0 +1,52 @@
+<%- include('partials/header') %>
+
+<!-- product details -->
+  <main class="container my-5">
+    <div class="row align-items-center g-5">
+      
+
+      <div class="col-12 col-md-6 text-center">
+        <div class="p-4 bg-light rounded-4 shadow-sm">
+          <img src="<%= product.image %>" alt="<%= product.name %>" class="img-fluid rounded-3 product-detail-img">
+        </div>
+      </div>
+
+
+      <div class="col-12 col-md-6">
+        <span class="badge bg-purple text-white mb-2 px-3 py-2 rounded-pill"><%= product.category %></span>
+        <h1 class="fw-bold mb-2 text-dark display-6"><%= product.name %></h1>
+        <h3 class="text-purple fw-bold mb-3 fs-4">$<%= product.price.toFixed(2) %> / month</h3>
+        
+        <p class="fw-bold text-dark"><%= product.stock > 0 ? 'In stock' : 'Out of stock' %></p>
+
+        <p class="text-secondary mb-4 leading-relaxed"><%= product.description %></p>
+
+        <ul class="list-unstyled mb-4 text-secondary small">
+          <li class="mb-2">✓ Custom formulated for your unique goals</li>
+          <li class="mb-2">✓ Delivered directly to your door monthly</li>
+          <li class="mb-2">✓ Free cancellation anytime with zero commitment</li>
+        </ul>
+
+        <div class="row g-3 align-items-center">
+          <div class="col-auto">
+            <label for="quantitySelect" class="col-form-label fw-bold text-dark">Quantity:</label>
+          </div>
+
+          <div class="col-auto">
+            <select id="quantitySelect" class="form-select rounded-pill px-5">
+              <option value="1" selected>1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+          </div>
+          
+          <div class="col-12 mt-3">
+            <button class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-6 fw-bold">Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+<%- include('partials/footer') %>

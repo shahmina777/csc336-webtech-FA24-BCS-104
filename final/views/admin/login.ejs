@@ -1,0 +1,21 @@
+<%- include('../partials/header') %>
+
+  <main class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-5">
+        <h2 class="fw-bold mb-4 text-dark fs-3">Admin Login</h2>
+
+        <% errors.forEach(error => { %>
+          <div class="alert alert-danger"><%= error %></div>
+        <% }) %>
+
+        <form action="/admin/login" method="POST">
+          <label for="password" class="form-label fw-bold text-dark">Password</label>
+          <input type="password" id="password" name="password" class="form-control rounded-pill mb-3">
+          <button type="submit" class="btn btn-dark w-100 rounded-pill">Log In</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+<%- include('../partials/footer') %>
