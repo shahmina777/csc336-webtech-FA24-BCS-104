@@ -1,0 +1,7 @@
+{
+  "name": "lab-4",
+  "private": true,
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

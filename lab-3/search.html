@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Live Product Search</title>
+</head>
+<body>
+  <input id="search" type="search" placeholder="Search products..." />
+  <ul id="list"></ul>
+
+  <script>
+    const products = [
+      "Wireless Mouse",
+      "Mechanical Keyboard",
+      "USB-C Hub",
+      "Monitor Stand",
+      "Webcam HD",
+      "Desk Lamp",
+      "Noise-Canceling Headphones",
+      "Portable SSD",
+      "Laptop Sleeve",
+      "HDMI Cable"
+    ];
+
+    const search = document.getElementById("search");
+    const list = document.getElementById("list");
+
+    function render(query = "") {
+      const q = query.trim().toLowerCase();
+      list.innerHTML = products
+        .filter(p => p.toLowerCase().includes(q))
+        .map(p => `<li>${p}</li>`)
+        .join("");
+    }
+
+    search.addEventListener("input", e => render(e.target.value));
+    render();
+  </script>
+</body>
+</html>

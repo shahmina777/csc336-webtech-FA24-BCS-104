@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quantity Stepper</title>
+</head>
+<body>
+  <button id="dec" type="button">-</button>
+  <span id="qty">1</span>
+  <button id="inc" type="button">+</button>
+
+  <script>
+    const qtyEl = document.getElementById("qty");
+    let qty = 1;
+
+    document.getElementById("inc").addEventListener("click", () => {
+      qty += 1;
+      qtyEl.textContent = qty;
+    });
+
+    document.getElementById("dec").addEventListener("click", () => {
+      if (qty > 1) qty -= 1;
+      qtyEl.textContent = qty;
+    });
+  </script>
+</body>
+</html>

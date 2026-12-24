@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Products</title>
+</head>
+<body>
+  <h1>Products</h1>
+  <ul id="products"></ul>
+
+  <script>
+    fetch("/api/products")
+      .then(res => res.json())
+      .then(items => {
+        const ul = document.getElementById("products");
+        ul.innerHTML = items
+          .map(item => `<li>${item.name} — $${item.price}</li>`)
+          .join("");
+      });
+  </script>
+</body>
+</html>
